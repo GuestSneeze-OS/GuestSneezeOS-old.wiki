@@ -8,14 +8,3 @@ Dual Core CPU
 Intel Or AMD GPU
 <br>
 8 GB FlashDrive (For The Installer)
-
-# Lite ISO (Sacred Snake Lites And Above)
-7 GB Unallocated Drive Space
-<br>
-1 GB Of RAM
-<br>
-Single Core CPU
-<br>
-Intel Or AMD CPU
-<br>
-4 GB Flash Drive (Installer)
